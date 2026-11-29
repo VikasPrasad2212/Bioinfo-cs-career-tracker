@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T06:45:37.104Z",
+  "lastUpdated": "2026-11-29T20:14:00.757Z",
   "status": "online",
   "source": "Automated GitHub Actions Multi-Portal Sync",
   "stats": {
@@ -77,6 +77,15 @@
   "liveJobsAndInternships": [],
   "liveNewsAndUpdates": [
     {
+      "id": "epmc-43105020",
+      "title": "Engineering human biology &lt;i&gt;In vitro&lt;/i&gt;: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-animal models and new approach methodologies.",
+      "authors": "Ganapathisankarakrishnan A, Murali SK, Shaji D, Sethuraman S, Oliveira JM, Sundaramurthi D, Kalaskar DM.",
+      "journal": "In Vitro Model",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1007/s44164-026-00164-4",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    },
+    {
       "id": "epmc-43061281",
       "title": "Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.",
       "authors": "Venkataramaiah C.",
@@ -137,15 +146,6 @@
       "journal": "Comput Biol Chem",
       "pubYear": "2027",
       "doiUrl": "https://doi.org/10.1016/j.compbiolchem.2026.109517",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    },
-    {
-      "id": "epmc-42976572",
-      "title": "Monotonic additive modeling reveals candidate biomarkers of cardio-renal-metabolic disorder susceptibility.",
-      "authors": "Sharma Y, Das A.",
-      "journal": "Comput Biol Chem",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.compbiolchem.2026.109530",
       "sourceDb": "Europe PMC / EMBL-EBI"
     }
   ]
