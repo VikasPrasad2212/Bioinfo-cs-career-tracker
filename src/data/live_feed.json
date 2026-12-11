@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T02:43:53.661Z",
+  "lastUpdated": "2026-12-11T05:37:55.740Z",
   "status": "online",
   "source": "Automated GitHub Actions Multi-Portal Sync",
   "stats": {
@@ -75,78 +75,5 @@
     }
   ],
   "liveJobsAndInternships": [],
-  "liveNewsAndUpdates": [
-    {
-      "id": "epmc-43105020",
-      "title": "Engineering human biology &lt;i&gt;In vitro&lt;/i&gt;: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-animal models and new approach methodologies.",
-      "authors": "Ganapathisankarakrishnan A, Murali SK, Shaji D, Sethuraman S, Oliveira JM, Sundaramurthi D, Kalaskar DM.",
-      "journal": "In Vitro Model",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1007/s44164-026-00164-4",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    },
-    {
-      "id": "epmc-43061281",
-      "title": "Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.",
-      "authors": "Venkataramaiah C.",
-      "journal": "In Vitro Model",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1007/s44164-026-00162-6",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    },
-    {
-      "id": "epmc-43065585",
-      "title": "Super-speciality medicine in India: A critical review of growth referral gaps and cluster-based reform.",
-      "authors": "Ghosh K.",
-      "journal": "Health Policy Open",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.hpopen.2026.100195",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    },
-    {
-      "id": "epmc-43069711",
-      "title": "Untargeted Metabolomics Profiling of Conotruncal Heart Defects Patient-Derived Fibroblasts.",
-      "authors": "Andhela LS, Kawathe R, Oza PS, Joshi MB, Uttarilli A, Chinthakindi S.",
-      "journal": "Rapid Commun Mass Spectrom",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1002/rcm.70210",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    },
-    {
-      "id": "epmc-43067944",
-      "title": "Evaluation of potential anti-inflammatory activity of &lt;i&gt;p&lt;/i&gt;-hydroxybenzoic acid isolated from &lt;i&gt;Vitex negundo&lt;/i&gt; Linn. on LPS-induced inflammation and AP-1 activation in A549 cells.",
-      "authors": "Patil RH, Kavya K, Naveen Kumar M, Kiran Kumar KM, Nagesh R, Babu RL, Kondaiah P.",
-      "journal": "Cytotechnology",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1007/s10616-026-01107-3",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    },
-    {
-      "id": "epmc-42987479",
-      "title": "Molecular insights and antimicrobial evaluation of 4-aminopyridinium-5-sulfosalicylate sesquihydrate: A dual in vitro and in silico approach.",
-      "authors": "Ananthi R, Sudha N, Shankar R.",
-      "journal": "Comput Biol Chem",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.compbiolchem.2026.109552",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    },
-    {
-      "id": "epmc-42987478",
-      "title": "Computational drug discovery and nanoformulation of Ajmaline from Rauwolfia serpentina: Machine learning-assisted development of pH-responsive solid lipid nanoparticles for enhanced anticancer therapy.",
-      "authors": "Alqahtani T, Alqahtani AM, Chidambaram K, Pradeep K, Murugesan V, Deshpande M, Palani S, Theivendren P.",
-      "journal": "Comput Biol Chem",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.compbiolchem.2026.109531",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    },
-    {
-      "id": "epmc-42976573",
-      "title": "A review of deep learning applications on histopathologic and genomic data in focal segmental glomerulosclerosis.",
-      "authors": "Srikar D, Dhimole VK, Reddy SS, Gantayat SS.",
-      "journal": "Comput Biol Chem",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.compbiolchem.2026.109517",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    }
-  ]
+  "liveNewsAndUpdates": []
 }
