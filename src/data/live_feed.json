@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T05:36:04.830Z",
+  "lastUpdated": "2026-12-13T04:09:57.647Z",
   "status": "online",
   "source": "Automated GitHub Actions Multi-Portal Sync",
   "stats": {
@@ -140,12 +140,12 @@
       "sourceDb": "Europe PMC / EMBL-EBI"
     },
     {
-      "id": "epmc-43014079",
-      "title": "The COSAS 2024 challenge: Cross-Organ and Cross-Scanner Adenocarcinoma Segmentation for domain generalization in computational pathology.",
-      "authors": "Meng B, Da Q, Long X, Wang J, Liu R, Wilm F, Breininger K, Li Y, Yang C, Huang J, Xu S, Wang H, Lu X, Cai P, Zhao Z, Gupta S, Shah N, Galdran A, Dutande P, Gajre S, Kim HH, Ko YS, Qayyum A, Niederer SA, Kuang Y, Xiao J, Stefanidis A, Wang S, Cheng G, Zuo Y, Li Y, Wang C, Shen L, Liu J.",
-      "journal": "Med Image Anal",
+      "id": "epmc-43019933",
+      "title": "Unveiling novel therapeutic targets and potent hits to combat antimicrobial resistance in Bacteroides fragilis.",
+      "authors": "Sureshan M, Vundavalli DS, Sanjay A, Srikanth S, Ulaganathan V, Mani U, Dhanaraj P, Trivedi RK.",
+      "journal": "Comput Biol Chem",
       "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.media.2026.104390",
+      "doiUrl": "https://doi.org/10.1016/j.compbiolchem.2026.109573",
       "sourceDb": "Europe PMC / EMBL-EBI"
     }
   ]
