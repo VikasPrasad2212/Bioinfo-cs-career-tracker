@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T17:34:44.432Z",
+  "lastUpdated": "2026-12-19T04:40:01.414Z",
   "status": "online",
   "source": "Automated GitHub Actions Multi-Portal Sync",
   "stats": {
@@ -95,6 +95,15 @@
       "sourceDb": "Europe PMC / EMBL-EBI"
     },
     {
+      "id": "epmc-42982077",
+      "title": "Retinoblastoma.",
+      "authors": "Toumasis PN, Chantada GL, Corson TW, de Graaf P, Gerrish A, Kaliki S, Mallipatna AC, Njambi L, Stathopoulos C, Dimaras H.",
+      "journal": "Lancet",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1016/s0140-6736(26)01382-6",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    },
+    {
       "id": "epmc-43065585",
       "title": "Super-speciality medicine in India: A critical review of growth referral gaps and cluster-based reform.",
       "authors": "Ghosh K.",
@@ -137,15 +146,6 @@
       "journal": "Comput Biol Chem",
       "pubYear": "2027",
       "doiUrl": "https://doi.org/10.1016/j.compbiolchem.2026.109592",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    },
-    {
-      "id": "epmc-43072354",
-      "title": "Automated tool support for brain tumor diagnosis with explainability using MRI images.",
-      "authors": "Dhodle S, Miriala S.",
-      "journal": "Comput Biol Chem",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.compbiolchem.2026.109601",
       "sourceDb": "Europe PMC / EMBL-EBI"
     }
   ]
