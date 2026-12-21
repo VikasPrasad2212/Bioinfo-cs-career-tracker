@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T04:55:11.778Z",
+  "lastUpdated": "2026-12-21T20:57:04.324Z",
   "status": "online",
   "source": "Automated GitHub Actions Multi-Portal Sync",
   "stats": {
@@ -75,5 +75,78 @@
     }
   ],
   "liveJobsAndInternships": [],
-  "liveNewsAndUpdates": []
+  "liveNewsAndUpdates": [
+    {
+      "id": "epmc-43204522",
+      "title": "Natural bioactive compounds as antivirals against chikungunya virus: global research trends and current insights (2006-2025).",
+      "authors": "Rathnayake S, Arunasalam M, Ramdas P, Rmt Balasubramaniam V.",
+      "journal": "Future Sci OA",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1080/20565623.2026.2780116",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    },
+    {
+      "id": "epmc-43105020",
+      "title": "Engineering human biology &lt;i&gt;In vitro&lt;/i&gt;: a comparative assessment of biodesign, manufacturing and validation strategies for next-generation non-animal models and new approach methodologies.",
+      "authors": "Ganapathisankarakrishnan A, Murali SK, Shaji D, Sethuraman S, Oliveira JM, Sundaramurthi D, Kalaskar DM.",
+      "journal": "In Vitro Model",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1007/s44164-026-00164-4",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    },
+    {
+      "id": "epmc-43061281",
+      "title": "Modern cell-based assays for biomedical research: from conventional methods to AI-driven high content analysis.",
+      "authors": "Venkataramaiah C.",
+      "journal": "In Vitro Model",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1007/s44164-026-00162-6",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    },
+    {
+      "id": "epmc-42982077",
+      "title": "Retinoblastoma.",
+      "authors": "Toumasis PN, Chantada GL, Corson TW, de Graaf P, Gerrish A, Kaliki S, Mallipatna AC, Njambi L, Stathopoulos C, Dimaras H.",
+      "journal": "Lancet",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1016/s0140-6736(26)01382-6",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    },
+    {
+      "id": "epmc-43065585",
+      "title": "Super-speciality medicine in India: A critical review of growth referral gaps and cluster-based reform.",
+      "authors": "Ghosh K.",
+      "journal": "Health Policy Open",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1016/j.hpopen.2026.100195",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    },
+    {
+      "id": "epmc-43214489",
+      "title": "Enabling aptamer sequence, structure, and characterization data curation for virus-related targets through AptViralDB.",
+      "authors": "Stovall GM, Milam VT.",
+      "journal": "Mol Ther Nucleic Acids",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1016/j.omtn.2026.103189",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    },
+    {
+      "id": "epmc-43125793",
+      "title": "Bio-nano interface of green-synthesized covellite copper sulfide nanoparticles with human serum albumin: physicochemical insights into the protein corona formation and inhibition of fibrillation.",
+      "authors": "Choudhury R, Kumari P, Baruah K, Kalita M, Goswami D, Aguan K, Das S, Singha Roy A.",
+      "journal": "Spectrochim Acta A Mol Biomol Spectrosc",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1016/j.saa.2026.129224",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    },
+    {
+      "id": "epmc-42700629",
+      "title": "Molecular basis of Fenazaquin resistance in Polyphagotarsonemus latus revealed by transcriptome profiling and real-time validation.",
+      "authors": "Augustine N, Mohan M, Ashok K, Selvapandian U, Selvamani SB, Aneesha PJ, Venkatesan T, Gracy RG, Sushil SN.",
+      "journal": "Comp Biochem Physiol Part D Genomics Proteomics",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1016/j.cbd.2026.101989",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    }
+  ]
 }
