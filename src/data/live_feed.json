@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T05:33:26.043Z",
+  "lastUpdated": "2026-12-23T18:52:09.972Z",
   "status": "online",
   "source": "Automated GitHub Actions Multi-Portal Sync",
   "stats": {
@@ -122,30 +122,30 @@
       "sourceDb": "Europe PMC / EMBL-EBI"
     },
     {
-      "id": "epmc-43214489",
-      "title": "Enabling aptamer sequence, structure, and characterization data curation for virus-related targets through AptViralDB.",
-      "authors": "Stovall GM, Milam VT.",
-      "journal": "Mol Ther Nucleic Acids",
+      "id": "epmc-43228525",
+      "title": "Targeted next-generation sequencing of pus samples for Mycobacterium tuberculosis drug resistance. ",
+      "authors": "Kambli P, Ajbani K, Rahmani S, Basu S, Shetty A, Patil T, Mehta I, Singh H, Rodrigues C.",
+      "journal": "Indian J Tuberc",
       "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.omtn.2026.103189",
+      "doiUrl": "https://doi.org/10.1016/j.ijtb.2026.07.015",
       "sourceDb": "Europe PMC / EMBL-EBI"
     },
     {
-      "id": "epmc-43125793",
-      "title": "Bio-nano interface of green-synthesized covellite copper sulfide nanoparticles with human serum albumin: physicochemical insights into the protein corona formation and inhibition of fibrillation.",
-      "authors": "Choudhury R, Kumari P, Baruah K, Kalita M, Goswami D, Aguan K, Das S, Singha Roy A.",
-      "journal": "Spectrochim Acta A Mol Biomol Spectrosc",
+      "id": "epmc-43228510",
+      "title": "Precision tuberculosis management: Emerging roles of artificial intelligence, genomics, and pharmacist-led therapeutic optimization. ",
+      "authors": "Mote S, Sarda R, Byakod VR, Patil V.",
+      "journal": "Indian J Tuberc",
       "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.saa.2026.129224",
+      "doiUrl": "https://doi.org/10.1016/j.ijtb.2026.09.003",
       "sourceDb": "Europe PMC / EMBL-EBI"
     },
     {
-      "id": "epmc-42700629",
-      "title": "Molecular basis of Fenazaquin resistance in Polyphagotarsonemus latus revealed by transcriptome profiling and real-time validation.",
-      "authors": "Augustine N, Mohan M, Ashok K, Selvapandian U, Selvamani SB, Aneesha PJ, Venkatesan T, Gracy RG, Sushil SN.",
-      "journal": "Comp Biochem Physiol Part D Genomics Proteomics",
+      "id": "epmc-43228504",
+      "title": "The emerging role of unconventional T cells in active pulmonary tuberculosis: Current insights and future perspectives. ",
+      "authors": "Suryawanshi P, Koli A, Patil-Takbhate B, Sagarkar S, Pardeshi A, Deshpande M, Tripathy S.",
+      "journal": "Indian J Tuberc",
       "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.cbd.2026.101989",
+      "doiUrl": "https://doi.org/10.1016/j.ijtb.2026.07.025",
       "sourceDb": "Europe PMC / EMBL-EBI"
     }
   ]
