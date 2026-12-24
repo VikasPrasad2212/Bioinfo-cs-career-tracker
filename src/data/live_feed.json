@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T18:52:09.972Z",
+  "lastUpdated": "2026-12-24T05:38:01.802Z",
   "status": "online",
   "source": "Automated GitHub Actions Multi-Portal Sync",
   "stats": {
@@ -123,7 +123,7 @@
     },
     {
       "id": "epmc-43228525",
-      "title": "Targeted next-generation sequencing of pus samples for Mycobacterium tuberculosis drug resistance. ",
+      "title": "Targeted next-generation sequencing of pus samples for Mycobacterium tuberculosis drug resistance.",
       "authors": "Kambli P, Ajbani K, Rahmani S, Basu S, Shetty A, Patil T, Mehta I, Singh H, Rodrigues C.",
       "journal": "Indian J Tuberc",
       "pubYear": "2027",
@@ -132,7 +132,7 @@
     },
     {
       "id": "epmc-43228510",
-      "title": "Precision tuberculosis management: Emerging roles of artificial intelligence, genomics, and pharmacist-led therapeutic optimization. ",
+      "title": "Precision tuberculosis management: Emerging roles of artificial intelligence, genomics, and pharmacist-led therapeutic optimization.",
       "authors": "Mote S, Sarda R, Byakod VR, Patil V.",
       "journal": "Indian J Tuberc",
       "pubYear": "2027",
@@ -141,7 +141,7 @@
     },
     {
       "id": "epmc-43228504",
-      "title": "The emerging role of unconventional T cells in active pulmonary tuberculosis: Current insights and future perspectives. ",
+      "title": "The emerging role of unconventional T cells in active pulmonary tuberculosis: Current insights and future perspectives.",
       "authors": "Suryawanshi P, Koli A, Patil-Takbhate B, Sagarkar S, Pardeshi A, Deshpande M, Tripathy S.",
       "journal": "Indian J Tuberc",
       "pubYear": "2027",
