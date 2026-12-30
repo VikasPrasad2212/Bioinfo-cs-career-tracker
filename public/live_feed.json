@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T05:45:10.141Z",
+  "lastUpdated": "2026-12-30T23:50:25.367Z",
   "status": "online",
   "source": "Automated GitHub Actions Multi-Portal Sync",
   "stats": {
@@ -77,6 +77,15 @@
   "liveJobsAndInternships": [],
   "liveNewsAndUpdates": [
     {
+      "id": "epmc-43254062",
+      "title": "Characterization and expression analysis of transgenic peanut (<i>Arachis hypogaea</i> L.) using synthetic glyphosate‑tolerant gene EPSPS CP4. ",
+      "authors": "Begum S, Khattak SH, Aslam MA, Ali GM, Gohar S, Yasin M, Zahid G, Munir MS, Alharbi NK, Alwutayd KM, Aloufi S, Alotaibi SS, Albogami S, Zulfiqar F, Tariq M, Ali SSM.",
+      "journal": "GM Crops Food",
+      "pubYear": "2027",
+      "doiUrl": "https://doi.org/10.1080/21645698.2026.2766702",
+      "sourceDb": "Europe PMC / EMBL-EBI"
+    },
+    {
       "id": "epmc-43204522",
       "title": "Natural bioactive compounds as antivirals against chikungunya virus: global research trends and current insights (2006-2025).",
       "authors": "Rathnayake S, Arunasalam M, Ramdas P, Rmt Balasubramaniam V.",
@@ -137,15 +146,6 @@
       "journal": "Indian J Tuberc",
       "pubYear": "2027",
       "doiUrl": "https://doi.org/10.1016/j.ijtb.2026.09.003",
-      "sourceDb": "Europe PMC / EMBL-EBI"
-    },
-    {
-      "id": "epmc-43228504",
-      "title": "The emerging role of unconventional T cells in active pulmonary tuberculosis: Current insights and future perspectives.",
-      "authors": "Suryawanshi P, Koli A, Patil-Takbhate B, Sagarkar S, Pardeshi A, Deshpande M, Tripathy S.",
-      "journal": "Indian J Tuberc",
-      "pubYear": "2027",
-      "doiUrl": "https://doi.org/10.1016/j.ijtb.2026.07.025",
       "sourceDb": "Europe PMC / EMBL-EBI"
     }
   ]
